@@ -1,0 +1,12 @@
+/* Increase navbar vertical height */
+.custom-navbar .navbar-collapse {
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+
+/* Optional: increase link padding for better spacing */
+.custom-navbar .nav-link {
+  padding-top: 12px !important;
+  padding-bottom: 12px !important;
+}
